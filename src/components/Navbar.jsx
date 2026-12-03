@@ -14,7 +14,11 @@ function Navbar() {
 
   return (
     <nav className="navbar" aria-label="Main navigation">
-      <a href="#home" className="navbar-logo">
+      <a
+        href="#home"
+        className="navbar-logo"
+        onClick={() => setMenuOpen(false)}
+      >
         Marlene<span>.</span>
       </a>
 
@@ -24,7 +28,7 @@ function Navbar() {
         aria-expanded={menuOpen}
         aria-controls="primary-navigation"
         aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-        onClick={() => setMenuOpen(!menuOpen)}
+        onClick={() => setMenuOpen(previous => !previous)}
       >
         <span />
         <span />
@@ -35,9 +39,12 @@ function Navbar() {
         className={`nav-links${menuOpen ? ' nav-links-open' : ''}`}
         id="primary-navigation"
       >
-        {links.map((link) => (
+        {links.map(link => (
           <li key={link.href}>
-            <a href={link.href} onClick={() => setMenuOpen(false)}>
+            <a
+              href={link.href}
+              onClick={() => setMenuOpen(false)}
+            >
               {link.label}
             </a>
           </li>

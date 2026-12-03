@@ -16,15 +16,18 @@ function Home() {
         </h1>
 
         <h2 className="home-role">
-          Software Engineer <span className="home-role-divider">|</span>{' '}
-          Aspiring AI &amp; Machine Learning Engineer
+          Software Engineer
+          <span className="home-role-divider"> | </span>
+          Full-Stack Developer
         </h2>
 
         <p className="home-bio">
-          Software Engineering graduate from AUCA with hands-on experience
-          in full-stack web development, IT support, and technology-driven
-          solutions. I build responsive applications and REST APIs, and I
-          am interested in applying technology to real-world challenges.
+          I am a Software Engineering graduate from AUCA with
+          hands-on experience building web applications, developing
+          REST APIs, and supporting IT systems. I work with Python,
+          Flask, React, JavaScript, and databases to create practical
+          technology solutions. I am also interested in artificial
+          intelligence and machine learning.
         </p>
 
         <div className="home-buttons">
@@ -45,9 +48,9 @@ function Home() {
           <a
             href="https://github.com/marleneuwamahoro"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
-            GitHub
+            GitHub ↗
           </a>
 
           <a
@@ -55,11 +58,11 @@ function Home() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            LinkedIn
+            LinkedIn ↗
           </a>
 
           <a href="mailto:marleneuwamahoro422@gmail.com">
-            Email
+            Email ↗
           </a>
         </div>
       </div>
