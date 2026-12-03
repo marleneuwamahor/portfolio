@@ -28,7 +28,7 @@ function Resume() {
   const downloadBtnStyle = { display: 'inline-block', padding: '16px 50px', backgroundColor: '#3b82f6', color: 'white', borderRadius: '8px', fontWeight: 'bold', fontSize: '1.1rem', textDecoration: 'none', boxShadow: '0 4px 20px rgba(59,130,246,0.4)' }
 
   return (
-    <div style={sectionStyle}>
+    <div id="skills" style={sectionStyle}>
       <span style={tagStyle}>MY RESUME</span>
       <h2 style={titleStyle}>Skills & Experience</h2>
       <p style={subtitleStyle}>What I bring to the table</p>
