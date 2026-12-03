@@ -1,10 +1,9 @@
 
-import { Link } from 'react-router-dom'
 import marleneImg from '../assets/pict.jpeg'
 
 function Home() {
   return (
-    <section className="home-section">
+    <section className="home-section" id="home">
       <div className="home-content">
         <span className="home-badge">
           SOFTWARE ENGINEERING GRADUATE
@@ -17,25 +16,21 @@ function Home() {
         </h1>
 
         <h2 className="home-role">
-          Software Engineer
-          <span> | </span>
-          Aspiring AI & Machine Learning Engineer
+          Software Engineer <span className="home-role-divider">|</span>{' '}
+          Aspiring AI &amp; Machine Learning Engineer
         </h2>
 
         <p className="home-bio">
-          I am a Software Engineering graduate with practical
-          experience in frontend development, Python backend
-          development, and IT support. I build web applications
-          using React, JavaScript, Python, and Flask. I am
-          particularly interested in applying artificial
-          intelligence and machine learning to real-world
-          challenges in healthcare and agriculture.
+          Software Engineering graduate from AUCA with hands-on experience
+          in full-stack web development, IT support, and technology-driven
+          solutions. I build responsive applications and REST APIs, and I
+          am interested in applying technology to real-world challenges.
         </p>
 
         <div className="home-buttons">
-          <Link to="/projects" className="home-primary-btn">
+          <a href="#projects" className="home-primary-btn">
             Explore My Projects
-          </Link>
+          </a>
 
           <a
             href="/cv.pdf"
@@ -58,7 +53,7 @@ function Home() {
           <a
             href="https://www.linkedin.com/in/marlene-uwamahoro-69a56b236/"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
             LinkedIn
           </a>
@@ -74,6 +69,7 @@ function Home() {
           src={marleneImg}
           alt="Marlene Uwamahoro"
           className="home-image"
+          fetchPriority="high"
         />
       </div>
     </section>
