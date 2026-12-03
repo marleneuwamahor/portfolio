@@ -1,5 +1,9 @@
 
+import { useState } from 'react'
+
 function Navbar() {
+  const [menuOpen, setMenuOpen] = useState(false)
+
   const links = [
     { href: '#home', label: 'Home' },
     { href: '#about', label: 'About' },
@@ -9,15 +13,33 @@ function Navbar() {
   ]
 
   return (
-    <nav className="navbar">
+    <nav className="navbar" aria-label="Main navigation">
       <a href="#home" className="navbar-logo">
         Marlene<span>.</span>
       </a>
 
-      <ul className="nav-links">
+      <button
+        className="nav-toggle"
+        type="button"
+        aria-expanded={menuOpen}
+        aria-controls="primary-navigation"
+        aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+        onClick={() => setMenuOpen(!menuOpen)}
+      >
+        <span />
+        <span />
+        <span />
+      </button>
+
+      <ul
+        className={`nav-links${menuOpen ? ' nav-links-open' : ''}`}
+        id="primary-navigation"
+      >
         {links.map((link) => (
           <li key={link.href}>
-            <a href={link.href}>{link.label}</a>
+            <a href={link.href} onClick={() => setMenuOpen(false)}>
+              {link.label}
+            </a>
           </li>
         ))}
       </ul>
