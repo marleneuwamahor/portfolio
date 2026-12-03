@@ -385,6 +385,22 @@ textarea:focus-visible {
   line-height: 1.65;
 }
 
+.project-contribution-sections {
+  display: grid;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.project-contribution-sections h4 {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: 0.95rem;
+}
+
+.project-contribution-sections .project-highlights {
+  margin-top: 8px;
+}
+
 .project-tags,
 .skill-list {
   display: flex;

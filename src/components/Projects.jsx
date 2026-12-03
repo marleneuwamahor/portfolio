@@ -8,7 +8,7 @@ function Projects() {
       description:
         'Final-year mobile health project focused on personalized dietary analysis and weight management.',
       role: 'Final-Year Project',
-      technologies: ['AI', 'Machine Learning', 'Computer Vision', 'Mobile Health'],
+      technologies: ['Python', 'Flask', 'SQLite', 'Computer Vision'],
       highlights: [
         'Designed an approach using computer-vision concepts to support food recognition and nutritional guidance.',
         'Designed features for tracking eating patterns and providing personalized recommendations.',
@@ -38,24 +38,41 @@ function Projects() {
     {
       title: 'Public Transport Booking System',
       description:
-        'Team-built booking platform to help passengers explore transport options and reserve seats.',
+        'A transport booking platform where passengers can explore routes, find available vehicles, and make bookings while providers manage their services and users.',
       role: 'Full-Stack Developer · Team Project',
-      technologies: ['React', 'Python', 'Flask', 'PostgreSQL'],
-      highlights: [
-        'Contributed passenger route search, trip discovery, seat reservations, and booking history.',
-        'Developed Flask REST APIs and contributed to provider tools for routes, vehicles, stops, and schedules.'
-      ],
+      technologies: ['React', 'Python', 'Flask', 'Postman', 'REST APIs'],
+      contributionSections: [
+  {
+    title: 'Frontend',
+    items: [
+      'Implemented protected routes for Home and Dashboard, including login redirection.',
+      'Integrated profile, route, stop, and vehicle-search functionality with backend APIs.',
+      'Developed a bookings dashboard displaying daily and weekly statistics, average bookings, and the busiest booking day.',
+      'Styled the Login and Account Creation pages.'
+    ]
+  },
+  {
+    title: 'Backend',
+    items: [
+      'Developed REST APIs for route information, route stops, and passenger and user profile retrieval.',
+      'Implemented user management APIs supporting creation, retrieval, updating, deletion, pagination, and SACCO-based access.'
+    ]
+  }
+],
       github: 'https://github.com/RobertTRL/Public-Transport-Booking-System'
     },
     {
       title: 'Agri Connect',
       description:
-        'Agricultural management platform for products, inventory, buyers, orders, and reports.',
+        'An agricultural management platform designed to help cooperatives manage products, inventory, buyers, orders, reports, and communication with members.',
       role: 'Frontend Developer · Team Project',
       technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
       highlights: [
-        'Built responsive dashboard interfaces and reusable interactive frontend components.',
-        'Collaborated with teammates using Git workflows, feature branches, and pull requests.'
+        'Built dashboard interfaces for managing agricultural products.',
+        'Implemented functionality for adding products and managing inventory.',
+        'Worked on pages for reports, orders, and buyers.',
+        'Developed member-management functionality.',
+        'Implemented messaging functionality to support communication with cooperative members.'
       ],
       live: 'https://agri-connect-frotned-end-7duu.vercel.app/'
     },

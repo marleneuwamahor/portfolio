@@ -4,11 +4,22 @@ function ProjectCard({ project }) {
       <p className="project-role">{project.role}</p>
       <h3>{project.title}</h3>
       <p className="project-description">{project.description}</p>
-      {project.highlights && (
+      {project.contributionSections ? (
+        <div className="project-contribution-sections">
+          {project.contributionSections.map(section => (
+            <section key={section.title} aria-label={`${section.title} contributions`}>
+              <h4>{section.title}</h4>
+              <ul className="project-highlights">
+                {section.items.map(item => <li key={item}>{item}</li>)}
+              </ul>
+            </section>
+          ))}
+        </div>
+      ) : project.highlights ? (
         <ul className="project-highlights">
           {project.highlights.map(item => <li key={item}>{item}</li>)}
         </ul>
-      )}
+      ) : null}
       {project.technologies && (
         <ul className="project-tags" aria-label="Technologies used">
           {project.technologies.map(item => <li key={item}>{item}</li>)}
