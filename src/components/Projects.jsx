@@ -1,41 +1,91 @@
-import { useState } from 'react'
 import ProjectCard from './ProjectCard'
-import AddProjectForm from './AddProjectForm'
-import img4 from '../assets/img4.jpg'
-import img5 from '../assets/img5.jpg'
 
 function Projects() {
-  const [projects, setProjects] = useState([
-    { id: 1, title: 'School Management System', description: 'Designed a web application to manage school activities such as student records, attendance, and course management.', image: img4, tech: ['HTML', 'CSS', 'JavaScript'] },
-    { id: 2, title: 'Dry Cleaning Management System', description: 'Developed a web-based system to manage dry cleaning operations, including customer orders, service tracking, and payment management.', image: img5, tech: ['HTML', 'CSS', 'JavaScript'] }
-  ])
-
-  const [showForm, setShowForm] = useState(false)
-
-  function addProject(newProject) {
-    setProjects([...projects, { ...newProject, id: Date.now() }])
-    setShowForm(false)
-  }
-
-  const sectionStyle = { display: 'flex', flexDirection: 'column', alignItems: 'center', padding: '80px 80px', minHeight: '100vh', backgroundColor: '#0f172a' }
-  const tagStyle = { display: 'inline-block', padding: '5px 14px', backgroundColor: 'rgba(59,130,246,0.1)', color: '#3b82f6', borderRadius: '6px', fontSize: '0.8rem', fontWeight: '700', marginBottom: '16px', border: '1px solid rgba(59,130,246,0.2)', letterSpacing: '1px' }
-  const titleStyle = { fontFamily: 'Lora, serif', fontSize: '2.6rem', fontWeight: 'bold', color: '#e2e8f0', textAlign: 'center', marginBottom: '12px' }
-  const subtitleStyle = { color: '#94a3b8', textAlign: 'center', marginBottom: '50px', fontSize: '1rem' }
-  const addBtnStyle = { padding: '12px 30px', backgroundColor: '#3b82f6', color: 'white', border: 'none', borderRadius: '8px', fontWeight: 'bold', fontSize: '0.95rem', cursor: 'pointer', marginBottom: '50px', boxShadow: '0 4px 20px rgba(59,130,246,0.3)' }
-  const gridStyle = { display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '30px', width: '100%', maxWidth: '1100px' }
+  const projects = [
+    {
+      title:
+        'AI-Powered Personalized Weight Management System with Computer Vision Food Recognition',
+      description:
+        'Final-year mobile health project focused on personalized dietary analysis and weight management.',
+      role: 'Final-Year Project',
+      technologies: ['AI', 'Machine Learning', 'Computer Vision', 'Mobile Health'],
+      highlights: [
+        'Designed an approach using computer-vision concepts to support food recognition and nutritional guidance.',
+        'Designed features for tracking eating patterns and providing personalized recommendations.',
+        'Researched user needs through surveys and interviews with nutrition professionals.'
+      ]
+    },
+    {
+      title: 'KONNECT Virtual Classroom',
+      description:
+        'Virtual classroom platform supporting course management, student enrollment, live sessions, and attendance tracking.',
+      role: 'Individual Backend Developer',
+      technologies: [
+        'Python',
+        'Django REST Framework',
+        'PostgreSQL',
+        'JWT',
+        'Swagger',
+        'Render'
+      ],
+      highlights: [
+        'Designed REST APIs for authentication, courses, enrollments, live sessions, and attendance.',
+        'Implemented JWT authentication, role-based access, and teacher approval workflows.',
+        'Documented endpoints with Swagger and deployed the backend on Render.'
+      ],
+      github: 'https://github.com/marleneuwamahor/KONNECT'
+    },
+    {
+      title: 'Public Transport Booking System',
+      description:
+        'Team-built booking platform to help passengers explore transport options and reserve seats.',
+      role: 'Full-Stack Developer · Team Project',
+      technologies: ['React', 'Python', 'Flask', 'PostgreSQL'],
+      highlights: [
+        'Contributed passenger route search, trip discovery, seat reservations, and booking history.',
+        'Developed Flask REST APIs and contributed to provider tools for routes, vehicles, stops, and schedules.'
+      ],
+      github: 'https://github.com/RobertTRL/Public-Transport-Booking-System'
+    },
+    {
+      title: 'Agri Connect',
+      description:
+        'Agricultural management platform for products, inventory, buyers, orders, and reports.',
+      role: 'Frontend Developer · Team Project',
+      technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
+      highlights: [
+        'Built responsive dashboard interfaces and reusable interactive frontend components.',
+        'Collaborated with teammates using Git workflows, feature branches, and pull requests.'
+      ],
+      live: 'https://agri-connect-frotned-end-7duu.vercel.app/'
+    },
+    {
+      title: 'React E-Commerce Admin Portal',
+      description:
+        'Responsive administration portal for managing products and application data.',
+      role: 'Frontend Developer',
+      technologies: ['React', 'Vite', 'React Router', 'Context API', 'Tailwind CSS'],
+      highlights: [
+        'Developed a responsive single-page administration platform for managing products and application data.',
+        'Implemented product creation, updating, searching, and state management features.',
+        'Integrated frontend components with REST APIs and applied reusable component architecture.'
+      ],
+      github: 'https://github.com/marleneuwamahoro/e-commerce'
+    }
+  ]
 
   return (
-    <section style={sectionStyle}>
-      <span style={tagStyle}>MY WORK</span>
-      <h2 style={titleStyle}>Featured Projects</h2>
-      <p style={subtitleStyle}>Things I have built so far</p>
-      <button style={addBtnStyle} onClick={() => setShowForm(!showForm)}>
-        {showForm ? '✕ Cancel' : '➕ Add New Project'}
-      </button>
-      {showForm && <AddProjectForm onAdd={addProject} />}
-      <div style={gridStyle}>
+    <section className="section projects-section" id="projects">
+      <div className="section-heading">
+        <p className="eyebrow">SELECTED WORK</p>
+        <h2 className="section-title">Projects</h2>
+        <p className="section-intro">
+          A selection of projects and the contributions I made.
+        </p>
+      </div>
+      <div className="project-grid">
         {projects.map(project => (
-          <ProjectCard key={project.id} project={project} />
+          <ProjectCard key={project.title} project={project} />
         ))}
       </div>
     </section>
